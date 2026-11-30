@@ -23,9 +23,9 @@
     "deploy": "NODE_OPTIONS=--max-old-space-size=8192 wrangler deploy"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.143",
-    "@ai-sdk/openai": "^3.0.144",
-    "@ai-sdk/vue": "^3.0.333",
+    "@ai-sdk/anthropic": "^3.0.146",
+    "@ai-sdk/openai": "^3.0.147",
+    "@ai-sdk/vue": "^3.0.339",
     "@cloudflare/workers-types": "^5.20261009.1",
     "@google/genai": "^3.6.1",
     "@iconify-json/lucide": "^1.2.158",
@@ -48,7 +48,7 @@
     "@takumi-rs/wasm": "^2.22.1",
     "@unlok-co/nuxt-stripe": "^6.0.2",
     "@vueuse/nuxt": "^15.0.0",
-    "ai": "^6.0.333",
+    "ai": "^6.0.339",
     "ai-gateway-provider": "^3.2.0",
     "better-sqlite3": "^13.2.0",
     "date-fns": "^4.4.0",
