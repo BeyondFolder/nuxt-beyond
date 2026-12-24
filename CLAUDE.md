@@ -48,52 +48,9 @@ Configure remote resource IDs in `wrangler.jsonc` under `env.remote` section.
 
 > **Critical:** AI Search MUST use remote mode. Files stored locally are inaccessible to AI Search.
 
-## MCP Server Usage
+## Docs lookup
 
-This project uses Model Context Protocol (MCP) servers for enhanced development assistance:
-
-### Nuxt UI MCP Server
-
-For Nuxt UI v4 component documentation and usage:
-
-```bash
-# Check Nuxt UI v4 component documentation
-# Use the claude-code-guide agent with questions about:
-# - UFileUpload component
-# - UButton, UInput, UTextarea components
-# - Component props, events, and styling
-# Example: "How do I use UFileUpload for file uploads with drag/drop?"
-```
-
-**When to use:**
-- Looking up Nuxt UI v4 component API documentation
-- Understanding component props and events
-- Checking component styling options
-- Verifying correct component usage patterns
-
-**Important notes:**
-- Refer to https://ui.nuxt.com/docs for official Nuxt UI v4 documentation
-- Check existing components in `app/components/` for implementation patterns
-- Use semantic colors (primary, secondary, success, etc.) instead of Tailwind classes
-
-### Nuxt MCP Server
-
-For Nuxt framework documentation and features:
-
-```bash
-# Check Nuxt framework documentation
-# Use for questions about:
-# - Nuxt composables (useFetch, useAsyncData, navigateTo)
-# - File-based routing and middleware
-# - Server API routes and utilities
-# - Nuxt modules and configuration
-```
-
-**When to use:**
-- Understanding Nuxt composables and utilities
-- Learning about file-based routing conventions
-- Checking server API route patterns
-- Verifying Nuxt configuration options
+Look up Nuxt and Nuxt UI v4 APIs with the Nuxt MCP servers when they are connected, otherwise at https://nuxt.com/docs and https://ui.nuxt.com/docs. Check `app/components/` for existing patterns first.
 
 ## Project Structure
 
@@ -490,20 +447,15 @@ Accent color: #0d9488
 
 # Important Instructions
 
-Do what has been asked; nothing more, nothing less.
-NEVER create files unless they're absolutely necessary for achieving your goal.
-ALWAYS prefer editing an existing file to creating a new one.
-NEVER proactively create documentation files (\*.md) or README files. Only create documentation files if explicitly requested by the User.
+Create documentation or README files only when asked.
 
 # Code Writing Recommendations
 
-- NEVER add comments unless explicitly requested by the user
-- Variable and function names should be self-explanatory
-- Avoid obvious comments like "// Reactive state", "// Handle form submission", etc.
-- ALWAYS use multi-line format for if statements, never single-line:
+- No code comments unless asked.
+- Use multi-line format for if statements, never single-line:
   - ❌ Bad: `if (projects.value.length === 0) return null;`
   - ✅ Good: `if (projects.value.length === 0) {\n    return null;\n  }`
-- ALWAYS add an empty line at the end of files
+- End every file with a newline
 
 ## Nuxt UI v4 Color Guidelines
 
